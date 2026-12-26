@@ -1,0 +1,136 @@
+[
+  {
+    "title": "Fee drag",
+    "expected": "Net -0.25",
+    "input": {
+      "received": 10,
+      "required": true,
+      "bars": [
+        [
+          11,
+          "100"
+        ],
+        [
+          12,
+          "101.5"
+        ],
+        [
+          13,
+          "101.25"
+        ]
+      ],
+      "cost": "1.50"
+    }
+  },
+  {
+    "title": "Lower costs",
+    "expected": "Net 1.05",
+    "input": {
+      "received": 10,
+      "required": true,
+      "bars": [
+        [
+          11,
+          "100"
+        ],
+        [
+          12,
+          "101.5"
+        ],
+        [
+          13,
+          "101.25"
+        ]
+      ],
+      "cost": "0.20"
+    }
+  },
+  {
+    "title": "Late source",
+    "expected": "Rejected",
+    "input": {
+      "received": 11,
+      "required": true,
+      "bars": [
+        [
+          11,
+          "100"
+        ],
+        [
+          12,
+          "101.5"
+        ],
+        [
+          13,
+          "101.25"
+        ]
+      ],
+      "cost": "0.20"
+    }
+  },
+  {
+    "title": "Feed missing",
+    "expected": "Rejected",
+    "input": {
+      "received": 9,
+      "required": false,
+      "bars": [
+        [
+          11,
+          "100"
+        ],
+        [
+          12,
+          "101.5"
+        ],
+        [
+          13,
+          "101.25"
+        ]
+      ],
+      "cost": "0.20"
+    }
+  },
+  {
+    "title": "Bar missing",
+    "expected": "Unscored",
+    "input": {
+      "received": 9,
+      "required": true,
+      "bars": [
+        [
+          11,
+          "100"
+        ],
+        [
+          13,
+          "101.25"
+        ]
+      ],
+      "cost": "0.20"
+    }
+  },
+  {
+    "title": "Break even",
+    "expected": "Net 0.00",
+    "input": {
+      "received": 9,
+      "required": true,
+      "bars": [
+        [
+          11,
+          "100"
+        ],
+        [
+          12,
+          "101.5"
+        ],
+        [
+          13,
+          "101.25"
+        ]
+      ],
+      "cost": "1.25"
+    }
+  }
+]
